@@ -38,7 +38,7 @@ objectdb-2.9.x/
 ## Team members
 - Mohamed Mahmoud Marie Ali (G2)
 - Mostafa Mahmoud Marie Ali (G2)
-- Alansary Fouad Mahmoud (G2)
+- Alansary Fouad Mahmoud (G1)
 
 ## Supervised by
 - Dr. Ahmed Said
