@@ -1,0 +1,262 @@
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-12-08 02:36:45 #1 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:45 #2 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #3 type] 
+Type odb_test.Customer is not enhanced.
+
+[2026-12-08 02:36:46 #4 type] 
+Type odb_test.CustomerOrder is not enhanced.
+
+[2026-12-08 02:36:46 #5 type] 
+Type odb_test.Product is not enhanced.
+
+[2026-12-08 02:36:46 #6 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #7 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #8 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #9 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #10 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #11 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #12 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #13 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #14 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #15 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #16 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #17 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #18 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #19 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #20 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #21 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #22 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #23 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #24 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #25 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #26 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #27 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #28 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #29 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #30 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #31 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #32 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #33 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #34 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #35 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #36 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #37 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #38 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #39 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #40 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #41 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #42 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #43 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #44 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #45 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #46 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #47 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #48 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #49 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #50 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #51 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #52 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #53 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #54 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #55 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #56 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #57 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #58 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #59 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #60 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #61 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #62 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:46 #63 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #64 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:46 #65 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:47 #66 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:47 #67 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 17964@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:47 #68 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:47 #69 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 17964@DESKTOP-NE6OC4O
+
+------------------------------------------------------------------------------------------------------------------------
+
+[2026-12-08 02:36:56 #1 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 25200@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:56 #2 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:56 #3 type] 
+Type odb_test.Customer is not enhanced.
+
+[2026-12-08 02:36:56 #4 type] 
+Type odb_test.CustomerOrder is not enhanced.
+
+[2026-12-08 02:36:56 #5 type] 
+Type odb_test.Product is not enhanced.
+
+[2026-12-08 02:36:56 #6 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 25200@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:56 #7 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 25200@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:56 #8 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:56 #9 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 25200@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:56 #10 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 25200@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:56 #11 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:56 #12 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 25200@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:56 #13 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 25200@DESKTOP-NE6OC4O
+
+[2026-12-08 02:36:56 #14 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+
+[2026-12-08 02:36:56 #15 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 25200@DESKTOP-NE6OC4O
+
+[2026-12-08 02:40:16 #16 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is opened by 25200@DESKTOP-NE6OC4O
+
+[2026-12-08 02:40:16 #17 store] 
+Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
+

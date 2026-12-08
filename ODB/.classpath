@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="lib" path="C:/Users/mohamed/Downloads/Object-Oriented-Database-Project/objectdb-2.9.6/bin/objectdb-2.9.6.jar"/>
+	<classpathentry kind="lib" path="C:/Users/mohamed/Downloads/Object-Oriented-Database-Project/objectdb-2.9.6/bin/javax.persistence-api-2.2.jar"/>
+	<classpathentry kind="lib" path="C:/Users/mohamed/Downloads/Object-Oriented-Database-Project/objectdb-2.9.6/bin/javax.transaction-api-1.3.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
