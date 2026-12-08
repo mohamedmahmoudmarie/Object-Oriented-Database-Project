@@ -7,7 +7,7 @@ git init
 git config user.name >nul 2>&1 || git config user.name "Mohamed Mahmoud Marie Ali"
 git config user.email >nul 2>&1 || git config user.email "mohamedmahmoudmarie@users.noreply.github.com"
 git add .
-git commit -m "Object Oriented Database Project - GearVerse"
+git commit -m "Update README: team, groups, supervisor and TAs"
 git log --oneline
 echo === git branch / remote / push ===
 git branch -M main

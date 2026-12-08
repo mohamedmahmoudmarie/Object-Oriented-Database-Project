@@ -36,6 +36,13 @@ objectdb-2.9.x/
 4. Open `odbtest.odb` with ObjectDB's `explorer.exe` to view the database in table/tree form.
 
 ## Team members
-1. Mohamed Mahmoud Marie Ali
-2. Mostafa Mahmoud Marie Ali
-3. Alansary Fouad Mahmoud
+- Mohamed Mahmoud Marie Ali (G2)
+- Mostafa Mahmoud Marie Ali (G2)
+- Alansary Fouad Mahmoud (G2)
+
+## Supervised by
+- Dr. Ahmed Said
+
+## Teaching Assistants
+- Eng. Eman Rady
+- Eng. Shahd Mostafa

@@ -260,3 +260,6 @@ Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2
 [2026-12-08 02:40:16 #17 store] 
 Configuration path: C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\objectdb.conf
 
+[2026-12-08 02:40:17 #18 store] 
+Database 'C:\Users\mohamed\Downloads\Object-Oriented-Database-Project\objectdb-2.9.6\db\odbtest.odb' is closed by 25200@DESKTOP-NE6OC4O
+
